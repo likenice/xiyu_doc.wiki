@@ -1,0 +1,26 @@
+* 简介
+    * [业务架构]
+    * [部门架构]
+    * [技术架构]
+    * [IDC架构]
+    * [平台技术栈]
+    * [服务器及软件]
+
+* 规范
+    * 开发规范
+        * [服务层接口开发规范](http://10.10.10.6/doc/general/wikis/apistandard)
+        * [java开发规范](http://10.10.10.6/doc/general/wikis/javastandard)
+        * [mysql设计规范](http://10.10.10.6/doc/general/wikis/mysqlstandard)
+    * 日志规范   
+        * [java日志规范]
+    * Git规范   
+        * [Git规范]
+    * 数据规范
+        * [数据存储规范]
+        * [数据统计规范]
+* 上线规范与总结
+    * [上线问题与规范总结]
+ * 统一编码
+        * [统一返回状态V1]
+        * [公共信息]
+ * 应用相关接口

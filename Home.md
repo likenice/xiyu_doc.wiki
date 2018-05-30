@@ -9,7 +9,7 @@
 * 规范
     * 开发规范
         * [服务层接口开发规范](http://10.10.10.6/doc/general/wikis/apistandard)
-        * [java开发规范](http://10.10.10.6/doc/general/wikis/javastandard)
+        * [java开发规范](/likenice/xiyu_doc/wiki/java开发规范)
         * [mysql设计规范](http://10.10.10.6/doc/general/wikis/mysqlstandard)
     * 日志规范   
         * [java日志规范]

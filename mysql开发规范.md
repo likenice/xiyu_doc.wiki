@@ -27,3 +27,6 @@
 说明：float和 double在存储的时候，存在精度损失的问题，很可能在值的比较时，得到不
 
 正确的结果。如果存储的数据范围超过 decimal的范围，建议将数据拆成整数和小数分开存储。
+
+7.【强制】非特殊情况,所有表均有 
+ 创建时间: create_time (datetime), 创建人: creator_id (int), 更新时间: update_time(datetime), 更新人: updator_id(int), 删除状态: delete_flag(int)

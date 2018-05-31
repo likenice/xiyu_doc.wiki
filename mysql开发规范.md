@@ -31,6 +31,7 @@
 7.【强制】非特殊情况,所有表均有 
  创建时间: create_time (datetime), 创建人: creator_id (int),创建人姓名: creator_name(varchar), 更新时间: update_time(datetime), 更新人: updator_id(int),更新人姓名: updator_name(varchar), 删除状态: delete_flag(int)
 
+```
 例:
 CREATE TABLE `company_demo` (
   `cd_id` int(11) NOT NULL AUTO_INCREMENT COMMENT 'id',
@@ -50,3 +51,5 @@ CREATE TABLE `company_demo` (
   PRIMARY KEY (`cd_id`),
   UNIQUE KEY `uk_cd_name` (`cd_name`) COMMENT '企业名称唯一索引'
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT '公司demo表';
+
+```

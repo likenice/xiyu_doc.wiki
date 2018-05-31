@@ -30,3 +30,23 @@
 
 7.【强制】非特殊情况,所有表均有 
  创建时间: create_time (datetime), 创建人: creator_id (int),创建人姓名: creator_name(varchar), 更新时间: update_time(datetime), 更新人: updator_id(int),更新人姓名: updator_name(varchar), 删除状态: delete_flag(int)
+
+例:
+CREATE TABLE `company_demo` (
+  `cd_id` int(11) NOT NULL AUTO_INCREMENT COMMENT 'id',
+  `cd_name` varchar(255) DEFAULT '' COMMENT '企业名称（精准名称）',
+  `cd_is_enter` tinyint(1) DEFAULT '0' COMMENT '是否入驻',  
+  `cd_enter_status` tinyint(1) DEFAULT '0' COMMENT '入驻状态 0退租 1未入驻 2待入驻 3已入驻', 
+  `cd_enter_time` datetime DEFAULT CURRENT_TIMESTAMP COMMENT '入住时间',
+  `cd_remark` varchar(1000) DEFAULT '' COMMENT '备注',
+  `cd_finance_amount` decimal(14,4) DEFAULT 0 COMMENT '已融资总金额',
+  `delete_flag` tinyint(1) DEFAULT '0' COMMENT '是否国家认定高新企业（1：是；0：否）',
+  `create_time` datetime DEFAULT CURRENT_TIMESTAMP COMMENT '创建时间',
+  `creator_id` int(11)  COMMENT '创建人id',
+  `creator_name` varchar(32)  COMMENT '创建人',
+  `update_time` datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP COMMENT '更新时间',
+  `updator_id` int(11) COMMENT '更新人id',
+  `updator_name` varchar(32) COMMENT '更新人',
+  PRIMARY KEY (`cd_id`),
+  UNIQUE KEY `uk_cd_name` (`cd_name`) COMMENT '企业名称唯一索引'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT '公司demo表';

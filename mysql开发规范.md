@@ -41,7 +41,7 @@ CREATE TABLE `company_demo` (
   `cd_enter_time` datetime DEFAULT CURRENT_TIMESTAMP COMMENT '入住时间',
   `cd_remark` varchar(1000) DEFAULT '' COMMENT '备注',
   `cd_finance_amount` decimal(14,4) DEFAULT 0 COMMENT '已融资总金额',
-  `delete_flag` tinyint(1) DEFAULT '0' COMMENT '是否国家认定高新企业（1：是；0：否）',
+  `delete_flag` tinyint(1) DEFAULT '0' COMMENT '是否删除',
   `create_time` datetime DEFAULT CURRENT_TIMESTAMP COMMENT '创建时间',
   `creator_id` int(11)  COMMENT '创建人id',
   `creator_name` varchar(32)  COMMENT '创建人',
